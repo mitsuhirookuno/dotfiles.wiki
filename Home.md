@@ -4,5 +4,5 @@
 - rubymine&docker
   - [jetbrain](https://www.jetbrains.com/help/ruby/using-docker-compose-as-a-remote-interpreter.html)
   - [blog](http://moritamori.hatenablog.com/entry/docker_rubymine_debug)
-- rails panel
+- Rails meta_request gem and Rails Panel
   - [rails panel](https://rubyinrails.com/2014/05/31/rails-meta_request-gem-rails-panel/)
