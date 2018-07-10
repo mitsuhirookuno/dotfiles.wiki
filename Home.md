@@ -6,3 +6,4 @@
   - [blog](http://moritamori.hatenablog.com/entry/docker_rubymine_debug)
 - Rails meta_request gem and Rails Panel
   - [rails panel](https://rubyinrails.com/2014/05/31/rails-meta_request-gem-rails-panel/)
+- fish?
