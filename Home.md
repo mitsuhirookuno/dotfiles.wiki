@@ -7,3 +7,6 @@
 - Rails meta_request gem and Rails Panel
   - [rails panel](https://rubyinrails.com/2014/05/31/rails-meta_request-gem-rails-panel/)
 - fish
+  - http://fish.rubikitch.com/tutorial/
+- vuejs
+  - https://jp.vuejs.org/v2/guide/index.html
