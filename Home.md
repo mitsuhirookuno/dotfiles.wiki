@@ -1,6 +1,7 @@
 - pgweb
   - [pgweb(blog)](http://blog.319ring.net/2016/06/13/pgweb/)
   - [pgweb(公式)](http://sosedoff.github.io/pgweb/)
+  - rubymineの方が私は合うかも？
 - rubymine&docker
   - [jetbrain](https://www.jetbrains.com/help/ruby/using-docker-compose-as-a-remote-interpreter.html)
   - [blog](http://moritamori.hatenablog.com/entry/docker_rubymine_debug)
