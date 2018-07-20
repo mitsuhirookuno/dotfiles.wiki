@@ -13,3 +13,5 @@
   - https://jp.vuejs.org/v2/guide/index.html
 - docker内の日付操作
   - http://fly1tkg.hatenablog.jp/entry/2017/02/01/210941
+- js実行環境（イケてるか不明）
+  - https://playcode.io/
