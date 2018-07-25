@@ -19,3 +19,5 @@
   - https://emoji-gen.ninja/
 - json
   - http://jsonviewer.stack.hu/
+- 郵便番号検索
+  - https://www.post.japanpost.jp/zipcode/index.html
