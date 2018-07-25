@@ -17,3 +17,5 @@
   - https://playcode.io/
 - slack
   - https://emoji-gen.ninja/
+- json
+  - http://jsonviewer.stack.hu/
