@@ -17,7 +17,7 @@
   - https://playcode.io/
 - slack
   - https://emoji-gen.ninja/
-- json
+- json formatter
   - http://jsonviewer.stack.hu/
 - 郵便番号検索
   - https://www.post.japanpost.jp/zipcode/index.html
