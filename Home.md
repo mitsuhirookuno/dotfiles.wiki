@@ -9,6 +9,9 @@
   - [rails panel](https://rubyinrails.com/2014/05/31/rails-meta_request-gem-rails-panel/)
 - fish
   - http://fish.rubikitch.com/tutorial/
+- fish&powerline
+  - https://dev.classmethod.jp/etc/fish-shell-life/
+  - https://qiita.com/park-jh/items/557a9d5b470947aef2f5
 - vuejs
   - https://jp.vuejs.org/v2/guide/index.html
 - docker内の日付操作
@@ -23,6 +26,3 @@
   - https://www.post.japanpost.jp/zipcode/index.html
 - ES5 → ES6
   - https://lebab.io/try-it
-- fish&powerline
-  - https://dev.classmethod.jp/etc/fish-shell-life/
-  - https://qiita.com/park-jh/items/557a9d5b470947aef2f5
