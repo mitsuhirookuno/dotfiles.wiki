@@ -24,4 +24,5 @@
 - ES5 → ES6
   - https://lebab.io/try-it
 - fish&powerline
+  - https://dev.classmethod.jp/etc/fish-shell-life/
   - https://qiita.com/park-jh/items/557a9d5b470947aef2f5
