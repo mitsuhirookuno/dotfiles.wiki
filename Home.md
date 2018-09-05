@@ -12,6 +12,8 @@
 - fish&powerline
   - https://dev.classmethod.jp/etc/fish-shell-life/
   - https://qiita.com/park-jh/items/557a9d5b470947aef2f5
+- vim&powerline
+  - https://qiita.com/park-jh/items/557a9d5b470947aef2f5
 - vuejs
   - https://jp.vuejs.org/v2/guide/index.html
 - docker内の日付操作
