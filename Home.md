@@ -23,6 +23,8 @@
   - http://fly1tkg.hatenablog.jp/entry/2017/02/01/210941
 - js実行環境（イケてるか不明）
   - https://playcode.io/
+  - 正規表現
+    - http://scriptular.com/
 - slack
   - https://emoji-gen.ninja/
 - json formatter
