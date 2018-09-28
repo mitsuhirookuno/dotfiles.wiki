@@ -37,3 +37,5 @@
   - https://qiita.com/fisherman08/items/7593a654633e5808956a
 - Node(Express)
   - https://qiita.com/keitarou/items/298377ae34ec1b3df448
+- electron
+  - https://qiita.com/magaya0403/items/adebdf6f3dff3e5d1b86
