@@ -14,6 +14,7 @@
   - https://qiita.com/park-jh/items/557a9d5b470947aef2f5
 - vim&powerline
   - https://qiita.com/park-jh/items/557a9d5b470947aef2f5
+  - https://github.com/itchyny/lightline.vim
 - vuejs
   - https://jp.vuejs.org/v2/guide/index.html
 - vuenative
