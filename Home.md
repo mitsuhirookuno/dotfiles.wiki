@@ -47,3 +47,5 @@
   - https://qiita.com/gogotanaka/items/07f9f5ed8e93a47a8bcd
 - rails laravel
   - https://qiita.com/rf_p/items/59979fd5107556659a8d
+- centos7
+  - http://komen-tyu.hatenablog.com/entry/2017/04/25/181327
