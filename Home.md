@@ -49,3 +49,5 @@
   - https://qiita.com/rf_p/items/59979fd5107556659a8d
 - centos7
   - http://komen-tyu.hatenablog.com/entry/2017/04/25/181327
+- dotfiles
+  - https://github.com/nyangry/dotfiles
