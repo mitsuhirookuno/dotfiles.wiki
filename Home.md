@@ -51,3 +51,7 @@
   - http://komen-tyu.hatenablog.com/entry/2017/04/25/181327
 - dotfiles
   - https://github.com/nyangry/dotfiles
+
+```
+PHP_BUILD_CONFIGURE_OPTS="--with-openssl=$(brew --prefix openssl) --with-libxml-dir=$(brew --prefix libxml2)" PHP_BUILD_EXTRA_MAKE_ARGUMENTS=-j4 phpenv install 7.2.9
+```
