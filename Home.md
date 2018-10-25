@@ -59,3 +59,5 @@ PHP_BUILD_CONFIGURE_OPTS="--with-openssl=$(brew --prefix openssl) --with-libxml-
 Nuxt.js
 
 https://status.github.com/messages
+
+Alacritty
